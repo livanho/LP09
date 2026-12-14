@@ -1,0 +1,13 @@
+{
+  "name": "vacation-booking",
+  "version": "1.0.0",
+  "description": "In-memory vacation rental booking system with a Jest test suite",
+  "main": "src/bookingSystem.js",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
